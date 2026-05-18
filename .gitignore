@@ -22,3 +22,9 @@ yarn-error.log*
 
 # scratch
 src/lib/__sanity.mjs
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+!.env.example
